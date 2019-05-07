@@ -13,6 +13,8 @@ For example, to define how to handle `GET /books/new`, you have to define a subc
 
 All the `StaticPath` objects have the request as internal collaborator.
 
+> ⚠️ Static paths are handled before Dynamic paths.
+
 Summing it up:
 
 `StaticPath subclass: #NewBooksPath`
