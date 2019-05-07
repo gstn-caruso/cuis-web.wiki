@@ -34,7 +34,7 @@ BooksController>>#index: aRequest
 
 Here are two new elements:
 
-- `Heading` object, which represents an `H1` html element.
+- `Heading` object, which represents an `H1` html element. You can know more about it [[Here|HTML-Elements]].
 - `RootsController>>#respondSuccessfully: aRequest with: htmlContent` which is usually the successful response for a request. 
   - If you want to respond with another kind of response, you can check WebRequest responses protocol.
   - `htmlContent` external collaborator is an object that will receive `#render` message and should return plain html.
